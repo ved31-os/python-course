@@ -1,0 +1,3 @@
+In this course, my goal is to gain a strong understanding of both backend and frontend development. I also want to learn Python in depth, starting from the basics and progressing to advanced concepts. Along the way, I aim to explore modern Python libraries and frameworks and use them to build meaningful projects that provide hands-on, practical experience.
+
+Additionally, I want to learn web development integrated with machine learning, including its core fundamentals and real-world applications. Building machine learning models, working on ML-based projects, and understanding how ML is applied in practical scenarios is the part I find most exciting, and I want to study it in detail.
